@@ -1,0 +1,532 @@
+/* GENERAL PAGE HERO */
+
+.page-hero {
+    padding: 105px 0;
+    background: #174D38;
+    color: white;
+    text-align: center;
+}
+
+.page-hero span {
+    color: #E99A42;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.page-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 5vw, 58px);
+    margin: 15px 0;
+}
+
+.page-hero p {
+    color: #DCE7DF;
+    font-size: 14px;
+}
+
+.page-section {
+    padding: 100px 0;
+}
+
+.page-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 70px;
+}
+
+.page-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    line-height: 1.25;
+    margin-bottom: 22px;
+}
+
+.page-title span {
+    color: #174D38;
+}
+
+.page-grid p {
+    font-size: 14px;
+    color: #727B73;
+    margin-bottom: 18px;
+}
+
+.page-image img {
+    height: 480px;
+    border-radius: 7px;
+    object-fit: cover;
+}
+
+
+/* VALUES */
+
+.values-section {
+    padding: 100px 0;
+    background: #F1F5F0;
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.value-card {
+    padding: 35px 25px;
+    background: white;
+    border-radius: 7px;
+}
+
+.value-card>i {
+    font-size: 30px;
+    color: #E99A42;
+    margin-bottom: 20px;
+}
+
+.value-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.value-card p {
+    font-size: 12px;
+    color: #727B73;
+}
+
+
+/* CAMPAIGN PAGE */
+
+.campaign-hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    background: url('https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=1800&q=85') center/cover;
+    color: white;
+}
+
+.campaign-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(10, 40, 26, .93), rgba(10, 40, 26, .45));
+}
+
+.campaign-hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+.campaign-hero-content>span {
+    color: #F3BD79;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 800;
+}
+
+.campaign-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(45px, 6vw, 70px);
+    line-height: 1.1;
+    margin: 20px 0;
+}
+
+.campaign-hero p {
+    max-width: 550px;
+    color: #E4EAE5;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.campaign-detail-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.campaign-detail-grid p {
+    color: #727B73;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.campaign-detail-grid h3 {
+    font-family: 'Playfair Display', serif;
+    margin: 30px 0 15px;
+}
+
+.campaign-detail-image {
+    position: relative;
+}
+
+.campaign-detail-image>img {
+    height: 490px;
+    border-radius: 7px;
+    object-fit: cover;
+}
+
+.campaign-note {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+    padding: 20px;
+    background: white;
+    border-radius: 6px;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.campaign-note>i {
+    font-size: 25px;
+    color: #E99A42;
+}
+
+.campaign-note strong {
+    font-size: 13px;
+}
+
+.campaign-note p {
+    font-size: 11px;
+    margin: 5px 0 0;
+}
+
+.campaign-list {
+    list-style: none;
+    margin-bottom: 30px;
+}
+
+.campaign-list li {
+    font-size: 13px;
+    margin-bottom: 13px;
+}
+
+.campaign-list i {
+    color: #174D38;
+    margin-right: 10px;
+}
+
+
+/* VOLUNTEER AND CONTACT FORMS */
+
+.volunteer-grid,
+.contact-page-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: start;
+}
+
+.volunteer-form-box {
+    padding: 35px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, .06);
+}
+
+.volunteer-form-box h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.volunteer-form-box>p {
+    color: #727B73;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+.volunteer-form-box .input-group {
+    margin-bottom: 18px;
+}
+
+.volunteer-form-box input,
+.volunteer-form-box select,
+.volunteer-form-box textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #E9EDE7;
+    border-radius: 5px;
+    font-size: 12px;
+    outline: none;
+    background: white;
+}
+
+.volunteer-form-box input:focus,
+.volunteer-form-box select:focus,
+.volunteer-form-box textarea:focus {
+    border-color: #174D38;
+}
+
+.volunteer-form-box textarea {
+    resize: vertical;
+}
+
+.volunteer-form-box button {
+    width: 100%;
+}
+
+.volunteer-benefit {
+    display: flex;
+    gap: 18px;
+    margin-top: 30px;
+}
+
+.volunteer-benefit>i {
+    color: #174D38;
+    font-size: 23px;
+    margin-top: 5px;
+}
+
+.volunteer-benefit h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+}
+
+.volunteer-benefit p {
+    color: #727B73;
+    font-size: 12px;
+}
+
+
+/* CONTACT */
+
+.contact-info-item {
+    display: flex;
+    gap: 18px;
+    margin-top: 30px;
+}
+
+.contact-info-item>i {
+    color: #174D38;
+    font-size: 22px;
+    margin-top: 5px;
+}
+
+.contact-info-item h3 {
+    font-size: 14px;
+}
+
+.contact-info-item p {
+    font-size: 12px;
+    color: #727B73;
+}
+
+
+/* GALLERY */
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.gallery-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 7px;
+    min-height: 300px;
+    background: #174D38;
+}
+
+.gallery-card img {
+    height: 300px;
+    transition: .4s;
+}
+
+.gallery-card:hover img {
+    transform: scale(1.06);
+}
+
+.gallery-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 30px 20px 18px;
+    background: linear-gradient(transparent, rgba(0, 0, 0, .85));
+    color: white;
+}
+
+.gallery-caption h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+}
+
+.gallery-caption p {
+    font-size: 11px;
+    color: #E2E8E2;
+}
+
+
+/* THANK YOU */
+
+.thankyou-section {
+    min-height: 75vh;
+    padding: 70px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #F1F5F0;
+}
+
+.thankyou-card {
+    max-width: 650px;
+    background: white;
+    padding: 65px 45px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, .06);
+}
+
+.success-icon {
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    background: #EAF3EC;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 25px;
+    color: #174D38;
+    font-size: 35px;
+}
+
+.thankyou-card h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.thankyou-card p {
+    font-size: 13px;
+    color: #727B73;
+    margin-bottom: 18px;
+}
+
+.thankyou-card .btn {
+    margin-top: 20px;
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width: 768px) {
+
+    .page-section,
+    .values-section {
+        padding: 70px 0;
+    }
+
+    .page-grid,
+    .campaign-detail-grid,
+    .volunteer-grid,
+    .contact-page-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .page-image img {
+        height: 330px;
+    }
+
+    .values-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .campaign-detail-image>img {
+        height: 350px;
+    }
+
+    .page-title {
+        font-size: 34px;
+    }
+
+    .thankyou-card {
+        padding: 45px 20px;
+    }
+
+    .thankyou-card h1 {
+        font-size: 30px;
+    }
+
+}
+
+@media(max-width: 480px) {
+
+    .values-grid,
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .volunteer-form-box {
+        padding: 25px 18px;
+    }
+
+}
+
+
+/* FLOATING WHATSAPP SUPPORT BUTTON */
+
+.whatsapp-support {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 62px;
+    height: 62px;
+    background: #25D366;
+    color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 35px;
+    text-decoration: none;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+    z-index: 9999;
+    transition: all 0.3s ease;
+}
+
+.whatsapp-support:hover {
+    background: #1ebe5d;
+    transform: translateY(-5px);
+    color: #ffffff;
+}
+
+.whatsapp-tooltip {
+    position: absolute;
+    right: 75px;
+    background: #174D38;
+    color: #ffffff;
+    padding: 10px 15px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s ease;
+}
+
+.whatsapp-support:hover .whatsapp-tooltip {
+    opacity: 1;
+    visibility: visible;
+}
+
+@media (max-width: 768px) {
+    .whatsapp-support {
+        width: 55px;
+        height: 55px;
+        font-size: 30px;
+        bottom: 20px;
+        right: 18px;
+    }
+}

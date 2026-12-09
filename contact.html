@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | JamesTalaricofoundation</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="pages.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container nav-container">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon"><i class="fas fa-hands-holding-child"></i></span>
+                JamesTalaricofoundation
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="campaign.html">Campaign</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <div class="nav-right">
+                <a href="index.html#donate" class="btn btn-primary nav-donate">Donate Now</a>
+
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+
+        </div>
+    </header>
+
+
+    <section class="page-hero">
+        <div class="container">
+            <span>WE WOULD LOVE TO HEAR FROM YOU</span>
+            <h1>Get In Touch.</h1>
+            <p>Questions, partnerships, volunteering or general enquiries? Contact our team.</p>
+        </div>
+    </section>
+
+
+    <section class="page-section">
+
+        <div class="container contact-page-grid">
+
+            <div>
+
+                <span class="section-tag">CONTACT INFORMATION</span>
+
+                <h2 class="page-title">Let's Start A Conversation.</h2>
+
+                <p>
+                    We welcome enquiries from donors, volunteers,
+                    community partners and individuals interested
+                    in supporting our humanitarian mission.
+                </p>
+
+                <div class="contact-info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h3>Location</h3>
+                        <p>Texas, United States</p>
+                    </div>
+                </div>
+
+                <div class="contact-info-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h3>Email</h3>
+                        <p>Replace with your official charity email.</p>
+                    </div>
+                </div>
+
+                <div class="contact-info-item">
+                    <i class="fas fa-heart"></i>
+                    <div>
+                        <h3>Our Mission</h3>
+                        <p>Supporting children and vulnerable communities.</p>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="volunteer-form-box">
+
+                <h2>Send Us A Message</h2>
+
+                <form id="contactForm">
+
+                    <div class="input-group">
+                        <label for="contactName">Full Name</label>
+                        <input type="text" id="contactName" required placeholder="Your name">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="contactEmail">Email Address</label>
+                        <input type="email" id="contactEmail" required placeholder="Your email">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="contactSubject">Subject</label>
+                        <input type="text" id="contactSubject" required placeholder="What is this about?">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="contactText">Message</label>
+                        <textarea id="contactText" rows="5" required placeholder="Write your message..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">
+                        Send Message
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+
+                    <p id="contactMessage" class="payment-message"></p>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <footer class="footer">
+        <div class="container footer-bottom-content">
+            <p>© <span class="currentYear"></span> JamesTalaricofoundation.</p>
+            <p>Texas, United States.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <!-- FLOATING WHATSAPP SUPPORT -->
+    <a href="https://wa.me/12345678900?text=Hello%20JamesTalaricoFoundation,%20I%20need%20some%20assistance."
+        class="whatsapp-support" target="_blank" rel="noopener noreferrer" aria-label="Contact us on WhatsApp">
+
+        <i class="fab fa-whatsapp"></i>
+
+        <span class="whatsapp-tooltip">Chat with us</span>
+
+    </a>
+
+</body>
+
+</html>

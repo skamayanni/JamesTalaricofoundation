@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Become a Volunteer | JamesTalaricofoundation</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="pages.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container nav-container">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon"><i class="fas fa-hands-holding-child"></i></span>
+                <span>JamesTalarico<span class="logo-highlight">foundation</span></span>
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="campaign.html">Campaign</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <div class="nav-right">
+                <a href="index.html#donate" class="btn btn-primary nav-donate">Donate Now</a>
+
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+
+        </div>
+    </header>
+
+
+    <section class="page-hero">
+        <div class="container">
+            <span>MAKE A DIFFERENCE</span>
+            <h1>Become A Volunteer.</h1>
+            <p>Give your time, share your skills and help bring hope to communities.</p>
+        </div>
+    </section>
+
+
+    <section class="page-section">
+
+        <div class="container volunteer-grid">
+
+            <div>
+
+                <span class="section-tag">JOIN OUR COMMUNITY</span>
+
+                <h2 class="page-title">
+                    Be Part Of Something Meaningful.
+                </h2>
+
+                <p>
+                    Volunteers play an important role in humanitarian work.
+                    Whether you have a few hours to spare or would like
+                    to participate regularly, your contribution matters.
+                </p>
+
+                <div class="volunteer-benefit">
+                    <i class="fas fa-heart"></i>
+                    <div>
+                        <h3>Community Outreach</h3>
+                        <p>Help organize and participate in outreach programs.</p>
+                    </div>
+                </div>
+
+                <div class="volunteer-benefit">
+                    <i class="fas fa-box-open"></i>
+                    <div>
+                        <h3>Food Distribution</h3>
+                        <p>Support food preparation, packing and distribution.</p>
+                    </div>
+                </div>
+
+                <div class="volunteer-benefit">
+                    <i class="fas fa-graduation-cap"></i>
+                    <div>
+                        <h3>Educational Support</h3>
+                        <p>Assist with educational and child-support initiatives.</p>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="volunteer-form-box">
+
+                <h2>Volunteer Registration</h2>
+
+                <p>Complete the form to express your interest.</p>
+
+                <form id="volunteerForm">
+
+                    <div class="input-group">
+                        <label for="volName">Full Name</label>
+                        <input type="text" id="volName" required placeholder="Your full name">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="volEmail">Email Address</label>
+                        <input type="email" id="volEmail" required placeholder="Your email">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="volPhone">Phone Number</label>
+                        <input type="tel" id="volPhone" required placeholder="Your phone number">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="volLocation">City / State</label>
+                        <input type="text" id="volLocation" required placeholder="e.g. Houston, Texas">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="volInterest">Area of Interest</label>
+
+                        <select id="volInterest" required>
+                            <option value="">Select an area</option>
+                            <option>Food Distribution</option>
+                            <option>Community Outreach</option>
+                            <option>Education Support</option>
+                            <option>Fundraising</option>
+                            <option>General Volunteering</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="volMessage">Tell Us About Yourself</label>
+                        <textarea id="volMessage" rows="4" placeholder="How would you like to contribute?"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">
+                        Submit Registration
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+
+                    <p id="volunteerMessage" class="payment-message"></p>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <footer class="footer">
+        <div class="container footer-bottom-content">
+            <p>© <span class="currentYear"></span> JamesTalaricofoundation.</p>
+            <p>Texas, United States.</p>
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
