@@ -139,25 +139,12 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
 
-
     // =====================================
-    // DONATION PAYMENT CONFIGURATION
+    // WHATSAPP DONATION SUPPORT
     // =====================================
 
-    /*
-       IMPORTANT:
-
-       Add your official payment link below.
-
-       This can be a Paystack Payment Page or another
-       legitimate payment link belonging to your charity.
-
-       Do not put secret payment API keys in this file.
-    */
-
-
-    const PAYMENT_LINK = "";
-
+    // Replace with your official WhatsApp number
+    const WHATSAPP_NUMBER = "+18177509748";
 
 
     // =====================================
@@ -165,85 +152,65 @@ document.addEventListener("DOMContentLoaded", function () {
     // =====================================
 
     const donateButton = document.getElementById("donateButton");
-
     const donorName = document.getElementById("donorName");
-
     const donorEmail = document.getElementById("donorEmail");
-
     const paymentMessage = document.getElementById("paymentMessage");
 
+    if (donateButton) {
 
-    donateButton.addEventListener("click", function () {
+        donateButton.addEventListener("click", function () {
 
-        const name = donorName.value.trim();
+            const name = donorName.value.trim();
+            const email = donorEmail.value.trim();
+            const amount = selectedAmount;
 
-        const email = donorEmail.value.trim();
+            paymentMessage.textContent = "";
 
-        const amount = selectedAmount;
+            if (!name) {
+                paymentMessage.textContent = "Please enter your full name.";
+                donorName.focus();
+                return;
+            }
 
+            if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+                paymentMessage.textContent = "Please enter a valid email address.";
+                donorEmail.focus();
+                return;
+            }
 
-        paymentMessage.textContent = "";
+            if (!Number.isFinite(amount) || amount < 100) {
+                paymentMessage.textContent = "Please enter a valid donation amount.";
+                return;
+            }
 
-        paymentMessage.style.color = "#174D38";
+            // Create WhatsApp message
+            const message = `
+        Hello JamesTalaricoFoundation Customer Support,
 
+        I would like to proceed with making a donation.
 
-        if (!name) {
+        DONOR INFORMATION
+        Name: ${name}
+        Email: ${email}
 
-            paymentMessage.textContent = "Please enter your full name.";
+        DONATION DETAILS
+        Amount: ${formatCurrency(amount)}
+        Purpose: ${selectedCause}
 
-            donorName.focus();
+        Please assist me with the next steps for completing my donation.
 
-            return;
+        Thank you.
+          `.trim();
 
-        }
+            // Open WhatsApp
+            const whatsappURL =
+                `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
 
+            window.open(whatsappURL, "_blank", "noopener,noreferrer");
 
-        if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        });
 
-            paymentMessage.textContent = "Please enter a valid email address.";
-
-            donorEmail.focus();
-
-            return;
-
-        }
-
-
-        if (!Number.isFinite(amount) || amount < 100) {
-
-            paymentMessage.textContent = "Please enter a donation amount of at least $100.";
-
-            customAmount.focus();
-
-            return;
-
-        }
-
-
-        if (!PAYMENT_LINK) {
-
-            paymentMessage.textContent =
-                "Thank you for your generosity! Our secure donation payment link is being configured. Please contact our team for verified donation arrangements.";
-
-            return;
-
-        }
-
-
-        /*
-          The payment page is opened separately.
-          The payment provider must be configured to handle
-          the correct amount and verify completed payments.
-        */
-
-
-        window.open(PAYMENT_LINK, "_blank", "noopener,noreferrer");
-
-
-    });
-
-
-
+    }
     // =====================================
     // AUTOMATIC COPYRIGHT YEAR
     // =====================================
