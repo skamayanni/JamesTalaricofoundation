@@ -3828,7 +3828,7 @@
         align-items: stretch;
         padding: 15px 20px;
         box-sizing: border-box;
-        box-shadow: 0 10px 20px rgba(0,0,0,0.12);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
         z-index: 9999;
     }
 
@@ -3850,6 +3850,33 @@
 
     .nav-right .nav-donate {
         display: none;
+    }
+
+}
+
+
+
+
+
+
+/* =====================================
+   JAMES SECTION - MOBILE LAYOUT
+===================================== */
+
+@media (max-width: 768px) {
+
+    .james-grid {
+        display: flex;
+        flex-direction: column-reverse;
+    }
+
+    .james-content {
+        width: 100%;
+    }
+
+    .james-image {
+        width: 100%;
+        margin-top: 25px;
     }
 
 }
