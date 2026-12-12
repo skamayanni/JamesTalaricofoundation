@@ -13,11 +13,11 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap"
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap"
         rel="stylesheet">
 
-    <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="pages.css">
@@ -160,28 +160,23 @@
 
             <div class="gallery-filters">
 
-                <button class="gallery-filter active"
-                    data-filter="all">
+                <button class="gallery-filter active" data-filter="all">
                     All Photos
                 </button>
 
-                <button class="gallery-filter"
-                    data-filter="community">
+                <button class="gallery-filter" data-filter="community">
                     Community
                 </button>
 
-                <button class="gallery-filter"
-                    data-filter="education">
+                <button class="gallery-filter" data-filter="education">
                     Education
                 </button>
 
-                <button class="gallery-filter"
-                    data-filter="food">
+                <button class="gallery-filter" data-filter="food">
                     Food Assistance
                 </button>
 
-                <button class="gallery-filter"
-                    data-filter="volunteers">
+                <button class="gallery-filter" data-filter="volunteers">
                     Volunteers
                 </button>
 
@@ -190,7 +185,7 @@
 
             <!-- PHOTO GRID -->
 
-             <div class="gallery-grid">
+            <div class="gallery-grid">
 
                 <div class="gallery-item" data-category="community">
                     <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=800&q=85"
@@ -202,7 +197,7 @@
                 </div>
 
                 <div class="gallery-item" data-category="education">
-                    <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=85"
+                    <img src="/img/chamerica.jpeg"
                         alt="Education">
                     <div class="gallery-caption">
                         <h3>Education Matters</h3>
@@ -229,7 +224,7 @@
                 </div>
 
                 <div class="gallery-item" data-category="community">
-                    <img src="https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?auto=format&fit=crop&w=800&q=85"
+                    <img src="/img/outreach.jpeg"
                         alt="Charitable giving">
                     <div class="gallery-caption">
                         <h3>Giving With Love</h3>
@@ -238,7 +233,7 @@
                 </div>
 
                 <div class="gallery-item" data-category="education">
-                    <img src="https://images.unsplash.com/photo-1489493585363-d69421e0edd3?auto=format&fit=crop&w=800&q=85"
+                    <img src="/img/community.jpeg"
                         alt="Community assistance">
                     <div class="gallery-caption">
                         <h3>Building Hope</h3>
@@ -247,7 +242,15 @@
                 </div>
 
                 <div class="gallery-item" data-category="food">
-                    <img src="/img/chamerica.jpeg"
+                    <img src="/img/charityyy.jpeg" alt="Community assistance">
+                    <div class="gallery-caption">
+                        <h3>Building Hope</h3>
+                        <p>Supporting communities</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="volunteers">
+                    <img src="https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?auto=format&fit=crop&w=800&q=85"
                         alt="Community assistance">
                     <div class="gallery-caption">
                         <h3>Building Hope</h3>
@@ -256,17 +259,7 @@
                 </div>
 
                 <div class="gallery-item" data-category="volunteers">
-                    <img src="https://images.unsplash.com/photo-1489493585363-d69421e0edd3?auto=format&fit=crop&w=800&q=85"
-                        alt="Community assistance">
-                    <div class="gallery-caption">
-                        <h3>Building Hope</h3>
-                        <p>Supporting communities</p>
-                    </div>
-                </div>
-
-                <div class="gallery-item" data-category="volunteers">
-                    <img src="/img/community-feeding.jpeg"
-                        alt="Community assistance">
+                    <img src="/img/community-feeding.jpeg" alt="Community assistance">
                     <div class="gallery-caption">
                         <h3>Building Hope</h3>
                         <p>Supporting communities</p>
@@ -282,24 +275,19 @@
 
     <!-- PHOTO PREVIEW MODAL -->
 
-    <div class="gallery-lightbox" id="galleryLightbox"
-        role="dialog" aria-modal="true" aria-label="Image preview">
+    <div class="gallery-lightbox" id="galleryLightbox" role="dialog" aria-modal="true" aria-label="Image preview">
 
-        <button class="gallery-lightbox-close"
-            aria-label="Close image preview">
+        <button class="gallery-lightbox-close" aria-label="Close image preview">
             <i class="fas fa-times"></i>
         </button>
 
-        <button class="gallery-lightbox-prev"
-            aria-label="Previous photograph">
+        <button class="gallery-lightbox-prev" aria-label="Previous photograph">
             <i class="fas fa-chevron-left"></i>
         </button>
 
-        <img src="" alt="Expanded gallery photograph"
-            id="lightboxImage">
+        <img src="" alt="Expanded gallery photograph" id="lightboxImage">
 
-        <button class="gallery-lightbox-next"
-            aria-label="Next photograph">
+        <button class="gallery-lightbox-next" aria-label="Next photograph">
             <i class="fas fa-chevron-right"></i>
         </button>
 
@@ -398,30 +386,54 @@
 
         // MOBILE NAVIGATION
 
-        const menuButton = document.querySelector(".mobile-menu-toggle");
-        const navigation = document.querySelector(".main-nav");
+        document.addEventListener("DOMContentLoaded", function () {
 
-        if (menuButton && navigation) {
+            const menuToggle = document.getElementById("menuToggle");
+            const navMenu = document.getElementById("navMenu");
 
-            menuButton.addEventListener("click", function () {
+            if (menuToggle && navMenu) {
 
-                navigation.classList.toggle("active");
+                menuToggle.addEventListener("click", function () {
 
-                const isOpen = navigation.classList.contains("active");
+                    navMenu.classList.toggle("active");
 
-                menuButton.setAttribute("aria-expanded", isOpen);
+                    const icon = menuToggle.querySelector("i");
 
-                const icon = menuButton.querySelector("i");
+                    if (navMenu.classList.contains("active")) {
 
-                if (isOpen) {
-                    icon.classList.replace("fa-bars", "fa-times");
-                } else {
-                    icon.classList.replace("fa-times", "fa-bars");
-                }
+                        icon.classList.remove("fa-bars");
+                        icon.classList.add("fa-times");
 
-            });
+                    } else {
 
-        }
+                        icon.classList.remove("fa-times");
+                        icon.classList.add("fa-bars");
+
+                    }
+
+                });
+
+                // Close menu after clicking a navigation link
+                navMenu.querySelectorAll("a").forEach(function (link) {
+
+                    link.addEventListener("click", function () {
+
+                        navMenu.classList.remove("active");
+
+                        const icon = menuToggle.querySelector("i");
+
+                        icon.classList.remove("fa-times");
+                        icon.classList.add("fa-bars");
+
+                    });
+
+                });
+
+            }
+
+        });
+
+
 
 
         // GALLERY FILTERS
@@ -578,4 +590,5 @@
     </script>
 
 </body>
+
 </html>

@@ -38,59 +38,39 @@
     <!-- HEADER -->
 
     <header class="header">
-
         <div class="container nav-container">
 
             <a href="index.html" class="logo">
-
                 <span class="logo-icon">
                     <i class="fas fa-hands-holding-child"></i>
                 </span>
 
                 <span>
-                    JamesTalarico
-                    <span class="logo-highlight">Foundation</span>
-
-                    <small>COMPASSION IN ACTION</small>
+                    JamesTalarico<span class="logo-highlight">foundation</span>
+                    <small>Giving Hope. Changing Lives.</small>
                 </span>
-
             </a>
 
-
             <nav class="nav-menu" id="navMenu">
-
                 <a href="index.html">Home</a>
                 <a href="about.html">About Us</a>
                 <a href="campaign.html">Our Campaign</a>
                 <a href="gallery.html">Gallery</a>
-                <!-- <a href="volunteer.html">Volunteer</a> -->
                 <a href="contact.html">Contact</a>
-
-                <a href="#donate" class="mobile-donate">
-                    Support Our Mission
-                    <i class="fas fa-arrow-right"></i>
-                </a>
-
+                <a href="volunteer.html" class="mobile-donate">Volunteer</a>
             </nav>
 
-
             <div class="nav-right">
-
-                <a href="#donate" class="btn btn-primary nav-donate">
-                    Donate Now
-                    <i class="fas fa-heart"></i>
+                <a href="index.html#donate" class="btn btn-primary nav-donate">
+                    Donate Now <i class="fas fa-arrow-right"></i>
                 </a>
 
-                <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
-
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
                     <i class="fas fa-bars"></i>
-
                 </button>
-
             </div>
 
         </div>
-
     </header>
 
 
@@ -617,30 +597,52 @@
 
     <script>
 
-        const menuButton = document.querySelector(".mobile-menu-toggle");
-        const navigation = document.querySelector(".main-nav");
+        document.addEventListener("DOMContentLoaded", function () {
 
-        if (menuButton && navigation) {
+            const menuToggle = document.getElementById("menuToggle");
+            const navMenu = document.getElementById("navMenu");
 
-            menuButton.addEventListener("click", function () {
+            if (menuToggle && navMenu) {
 
-                navigation.classList.toggle("active");
+                menuToggle.addEventListener("click", function () {
 
-                const isOpen = navigation.classList.contains("active");
+                    navMenu.classList.toggle("active");
 
-                menuButton.setAttribute("aria-expanded", isOpen);
+                    const icon = menuToggle.querySelector("i");
 
-                const icon = menuButton.querySelector("i");
+                    if (navMenu.classList.contains("active")) {
 
-                if (isOpen) {
-                    icon.classList.replace("fa-bars", "fa-times");
-                } else {
-                    icon.classList.replace("fa-times", "fa-bars");
-                }
+                        icon.classList.remove("fa-bars");
+                        icon.classList.add("fa-times");
 
-            });
+                    } else {
 
-        }
+                        icon.classList.remove("fa-times");
+                        icon.classList.add("fa-bars");
+
+                    }
+
+                });
+
+                // Close menu after clicking a navigation link
+                navMenu.querySelectorAll("a").forEach(function (link) {
+
+                    link.addEventListener("click", function () {
+
+                        navMenu.classList.remove("active");
+
+                        const icon = menuToggle.querySelector("i");
+
+                        icon.classList.remove("fa-times");
+                        icon.classList.add("fa-bars");
+
+                    });
+
+                });
+
+            }
+
+        });
 
     </script>
 
