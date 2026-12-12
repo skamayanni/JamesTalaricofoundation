@@ -1,6 +1,6 @@
 :root {
-    --primary: #174D38;
-    --primary-dark: #103728;
+    --primary: #142541;
+    --primary-dark: #0c182b;
     --secondary: #E99A42;
     --background: #FAFAF7;
     --white: #ffffff;
@@ -755,7 +755,7 @@ img {
     text-align: center;
     color: white;
     background:
-        linear-gradient(rgba(15, 59, 39, .91), rgba(15, 59, 39, .91)),
+        linear-gradient(#0f3b27e8, rgba(15, 59, 39, .91)),
         url('https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?auto=format&fit=crop&w=1600&q=85') center / cover;
 }
 
@@ -846,7 +846,7 @@ img {
 /* FOOTER */
 
 .footer {
-    background: #102E22;
+    background: #091a30;
     color: white;
     padding-top: 75px;
 }

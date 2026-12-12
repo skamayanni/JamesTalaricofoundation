@@ -5,156 +5,300 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Become a Volunteer | JamesTalaricofoundation</title>
+    <title>Volunteer | James Talarico Foundation</title>
+
+    <meta name="description"
+        content="Explore volunteer opportunities and learn how to participate in community-focused initiatives.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
     <link
-        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap"
         rel="stylesheet">
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="pages.css">
+
 </head>
 
 <body>
 
+    <!-- ANNOUNCEMENT BAR -->
+
+    <div class="announcement-bar">
+        <p>
+            Spreading kindness and supporting stronger communities.
+        </p>
+    </div>
+
+
+    <!-- HEADER -->
+
     <header class="header">
+
         <div class="container nav-container">
 
             <a href="index.html" class="logo">
-                <span class="logo-icon"><i class="fas fa-hands-holding-child"></i></span>
-                <span>JamesTalarico<span class="logo-highlight">foundation</span></span>
+
+                <span class="logo-icon">
+                    <i class="fas fa-hands-holding-child"></i>
+                </span>
+
+                <span>
+                    JamesTalarico
+                    <span class="logo-highlight">Foundation</span>
+
+                    <small>COMPASSION IN ACTION</small>
+                </span>
+
             </a>
 
+
             <nav class="nav-menu" id="navMenu">
+
                 <a href="index.html">Home</a>
                 <a href="about.html">About Us</a>
-                <a href="campaign.html">Campaign</a>
+                <a href="campaign.html">Our Campaign</a>
                 <a href="gallery.html">Gallery</a>
+                <!-- <a href="volunteer.html">Volunteer</a> -->
                 <a href="contact.html">Contact</a>
+
+                <a href="#donate" class="mobile-donate">
+                    Support Our Mission
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
             </nav>
 
-            <div class="nav-right">
-                <a href="index.html#donate" class="btn btn-primary nav-donate">Donate Now</a>
 
-                <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+            <div class="nav-right">
+
+                <a href="#donate" class="btn btn-primary nav-donate">
+                    Donate Now
+                    <i class="fas fa-heart"></i>
+                </a>
+
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+
                     <i class="fas fa-bars"></i>
+
                 </button>
+
             </div>
 
         </div>
+
     </header>
 
 
-    <section class="page-hero">
-        <div class="container">
-            <span>MAKE A DIFFERENCE</span>
-            <h1>Become A Volunteer.</h1>
-            <p>Give your time, share your skills and help bring hope to communities.</p>
+    <!-- VOLUNTEER HERO -->
+
+    <section class="volunteer-hero">
+
+        <div class="volunteer-hero-overlay"></div>
+
+        <div class="volunteer-hero-content">
+
+            <span>BE PART OF SOMETHING MEANINGFUL</span>
+
+            <h1>
+                Give Your Time.<br>
+                <span>Make a Difference.</span>
+            </h1>
+
+            <p>
+                Meaningful community support begins with people
+                who are willing to contribute their time, skills
+                and compassion.
+            </p>
+
+            <a href="#volunteer-opportunities" class="volunteer-hero-btn">
+
+                Explore Opportunities
+                <i class="fas fa-arrow-down"></i>
+
+            </a>
+
         </div>
+
     </section>
 
 
-    <section class="page-section">
+    <!-- INTRODUCTION -->
 
-        <div class="container volunteer-grid">
+    <section class="volunteer-intro">
 
-            <div>
+        <div class="volunteer-intro-container">
 
-                <span class="section-tag">JOIN OUR COMMUNITY</span>
+            <span class="volunteer-eyebrow">
+                VOLUNTEERING WITH PURPOSE
+            </span>
 
-                <h2 class="page-title">
-                    Be Part Of Something Meaningful.
+            <h2>
+                Your Time Can Help
+                <span>Strengthen Communities</span>
+            </h2>
+
+            <p>
+                Volunteering provides an opportunity to support
+                community-focused activities, encourage positive
+                relationships and contribute practical assistance
+                where it is needed.
+            </p>
+
+            <p>
+                Whether you have experience working with communities
+                or simply want to offer your time, there may be
+                opportunities to participate in suitable activities.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- VOLUNTEER OPPORTUNITIES -->
+
+    <section class="volunteer-opportunities" id="volunteer-opportunities">
+
+        <div class="volunteer-section-container">
+
+            <div class="volunteer-section-heading">
+
+                <span class="volunteer-eyebrow">
+                    HOW YOU CAN PARTICIPATE
+                </span>
+
+                <h2>
+                    Volunteer
+                    <span>Opportunities</span>
                 </h2>
 
                 <p>
-                    Volunteers play an important role in humanitarian work.
-                    Whether you have a few hours to spare or would like
-                    to participate regularly, your contribution matters.
+                    Explore some of the areas where volunteers
+                    may be able to contribute.
                 </p>
-
-                <div class="volunteer-benefit">
-                    <i class="fas fa-heart"></i>
-                    <div>
-                        <h3>Community Outreach</h3>
-                        <p>Help organize and participate in outreach programs.</p>
-                    </div>
-                </div>
-
-                <div class="volunteer-benefit">
-                    <i class="fas fa-box-open"></i>
-                    <div>
-                        <h3>Food Distribution</h3>
-                        <p>Support food preparation, packing and distribution.</p>
-                    </div>
-                </div>
-
-                <div class="volunteer-benefit">
-                    <i class="fas fa-graduation-cap"></i>
-                    <div>
-                        <h3>Educational Support</h3>
-                        <p>Assist with educational and child-support initiatives.</p>
-                    </div>
-                </div>
 
             </div>
 
 
-            <div class="volunteer-form-box">
+            <div class="volunteer-opportunity-grid">
 
-                <h2>Volunteer Registration</h2>
+                <!-- OPPORTUNITY 1 -->
 
-                <p>Complete the form to express your interest.</p>
+                <div class="volunteer-opportunity-card">
 
-                <form id="volunteerForm">
-
-                    <div class="input-group">
-                        <label for="volName">Full Name</label>
-                        <input type="text" id="volName" required placeholder="Your full name">
+                    <div class="volunteer-card-icon">
+                        <i class="fas fa-utensils"></i>
                     </div>
 
-                    <div class="input-group">
-                        <label for="volEmail">Email Address</label>
-                        <input type="email" id="volEmail" required placeholder="Your email">
+                    <h3>Community Food Assistance</h3>
+
+                    <p>
+                        Assist with approved food assistance
+                        activities, including organising supplies
+                        and supporting distribution events.
+                    </p>
+
+                </div>
+
+
+                <!-- OPPORTUNITY 2 -->
+
+                <div class="volunteer-opportunity-card">
+
+                    <div class="volunteer-card-icon">
+                        <i class="fas fa-book-open"></i>
                     </div>
 
-                    <div class="input-group">
-                        <label for="volPhone">Phone Number</label>
-                        <input type="tel" id="volPhone" required placeholder="Your phone number">
+                    <h3>Educational Support</h3>
+
+                    <p>
+                        Help support suitable educational activities,
+                        learning initiatives and community
+                        resource programmes.
+                    </p>
+
+                </div>
+
+
+                <!-- OPPORTUNITY 3 -->
+
+                <div class="volunteer-opportunity-card">
+
+                    <div class="volunteer-card-icon">
+                        <i class="fas fa-people-group"></i>
                     </div>
 
-                    <div class="input-group">
-                        <label for="volLocation">City / State</label>
-                        <input type="text" id="volLocation" required placeholder="e.g. Houston, Texas">
+                    <h3>Community Outreach</h3>
+
+                    <p>
+                        Support approved outreach activities
+                        designed to connect community members
+                        with relevant assistance.
+                    </p>
+
+                </div>
+
+
+                <!-- OPPORTUNITY 4 -->
+
+                <div class="volunteer-opportunity-card">
+
+                    <div class="volunteer-card-icon">
+                        <i class="fas fa-calendar-check"></i>
                     </div>
 
-                    <div class="input-group">
-                        <label for="volInterest">Area of Interest</label>
+                    <h3>Event Assistance</h3>
 
-                        <select id="volInterest" required>
-                            <option value="">Select an area</option>
-                            <option>Food Distribution</option>
-                            <option>Community Outreach</option>
-                            <option>Education Support</option>
-                            <option>Fundraising</option>
-                            <option>General Volunteering</option>
-                        </select>
+                    <p>
+                        Help with event preparation, organisation,
+                        registration and general coordination
+                        during community activities.
+                    </p>
+
+                </div>
+
+
+                <!-- OPPORTUNITY 5 -->
+
+                <div class="volunteer-opportunity-card">
+
+                    <div class="volunteer-card-icon">
+                        <i class="fas fa-laptop"></i>
                     </div>
 
-                    <div class="input-group">
-                        <label for="volMessage">Tell Us About Yourself</label>
-                        <textarea id="volMessage" rows="4" placeholder="How would you like to contribute?"></textarea>
+                    <h3>Administrative Support</h3>
+
+                    <p>
+                        Contribute suitable organisational,
+                        communication, documentation or
+                        administrative skills.
+                    </p>
+
+                </div>
+
+
+                <!-- OPPORTUNITY 6 -->
+
+                <div class="volunteer-opportunity-card">
+
+                    <div class="volunteer-card-icon">
+                        <i class="fas fa-handshake"></i>
                     </div>
 
-                    <button type="submit" class="btn btn-primary">
-                        Submit Registration
-                        <i class="fas fa-arrow-right"></i>
-                    </button>
+                    <h3>Community Partnerships</h3>
 
-                    <p id="volunteerMessage" class="payment-message"></p>
+                    <p>
+                        Help identify opportunities for
+                        collaboration with established community
+                        organisations.
+                    </p>
 
-                </form>
+                </div>
 
             </div>
 
@@ -163,15 +307,342 @@
     </section>
 
 
-    <footer class="footer">
-        <div class="container footer-bottom-content">
-            <p>© <span class="currentYear"></span> JamesTalaricofoundation.</p>
-            <p>Texas, United States.</p>
+    <!-- VOLUNTEER RESPONSIBILITIES -->
+
+    <section class="volunteer-responsibilities">
+
+        <div class="volunteer-responsibilities-container">
+
+            <div class="volunteer-responsibilities-content">
+
+                <span class="volunteer-eyebrow">
+                    OUR EXPECTATIONS
+                </span>
+
+                <h2>
+                    Volunteering With
+                    <span>Responsibility</span>
+                </h2>
+
+                <p>
+                    Volunteers help create a positive and respectful
+                    environment. Anyone participating in an activity
+                    should understand and follow its guidelines.
+                </p>
+
+
+                <div class="volunteer-responsibility-item">
+
+                    <i class="fas fa-check-circle"></i>
+
+                    <div>
+                        <h4>Respect and Compassion</h4>
+
+                        <p>
+                            Treat community members, fellow volunteers
+                            and staff with dignity and respect.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="volunteer-responsibility-item">
+
+                    <i class="fas fa-check-circle"></i>
+
+                    <div>
+                        <h4>Reliability</h4>
+
+                        <p>
+                            Communicate clearly and honour agreed
+                            volunteering commitments.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="volunteer-responsibility-item">
+
+                    <i class="fas fa-check-circle"></i>
+
+                    <div>
+                        <h4>Confidentiality</h4>
+
+                        <p>
+                            Respect the privacy and personal
+                            information of people receiving support.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="volunteer-responsibility-item">
+
+                    <i class="fas fa-check-circle"></i>
+
+                    <div>
+                        <h4>Follow Activity Guidelines</h4>
+
+                        <p>
+                            Follow applicable safety procedures,
+                            instructions and role-specific requirements.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="volunteer-responsibilities-image">
+
+                <img src="img/volunteers.jpeg" alt="Volunteers participating in community service">
+
+                <div class="volunteer-image-caption">
+                    <span>COMMUNITY. COMPASSION. PARTICIPATION.</span>
+                </div>
+
+            </div>
+
         </div>
+
+    </section>
+
+
+    <!-- HOW TO GET INVOLVED -->
+
+    <section class="volunteer-process">
+
+        <div class="volunteer-section-container">
+
+            <div class="volunteer-section-heading">
+
+                <span class="volunteer-eyebrow">
+                    GETTING STARTED
+                </span>
+
+                <h2>
+                    How to Get
+                    <span>Involved</span>
+                </h2>
+
+                <p>
+                    Expressing interest in volunteering is
+                    straightforward.
+                </p>
+
+            </div>
+
+
+            <div class="volunteer-process-grid">
+
+                <div class="volunteer-process-card">
+
+                    <div class="process-number">01</div>
+
+                    <h3>Make an Enquiry</h3>
+
+                    <p>
+                        Contact the organisation to express your
+                        interest in volunteering.
+                    </p>
+
+                </div>
+
+
+                <div class="volunteer-process-card">
+
+                    <div class="process-number">02</div>
+
+                    <h3>Discuss Opportunities</h3>
+
+                    <p>
+                        Discuss your interests, availability,
+                        skills and suitable volunteering roles.
+                    </p>
+
+                </div>
+
+
+                <div class="volunteer-process-card">
+
+                    <div class="process-number">03</div>
+
+                    <h3>Review Requirements</h3>
+
+                    <p>
+                        Review the relevant role expectations,
+                        safeguarding requirements and activity
+                        guidelines.
+                    </p>
+
+                </div>
+
+
+                <div class="volunteer-process-card">
+
+                    <div class="process-number">04</div>
+
+                    <h3>Confirm Participation</h3>
+
+                    <p>
+                        Participate only after your role,
+                        arrangements and any necessary checks
+                        have been confirmed.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- VOLUNTEER CTA -->
+
+    <section class="volunteer-cta">
+
+        <div class="volunteer-cta-content">
+
+            <span>YOUR COMMUNITY NEEDS PEOPLE WHO CARE</span>
+
+            <h2>
+                Interested in Volunteering?
+            </h2>
+
+            <p>
+                Contact our team to enquire about suitable
+                volunteering opportunities and participation
+                requirements.
+            </p>
+
+            <a href="index.html#contact" class="volunteer-contact-btn">
+
+                Contact Our Team
+                <i class="fas fa-arrow-right"></i>
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ORGANISATION DISCLOSURE -->
+
+    <section class="volunteer-disclosure">
+
+        <div class="volunteer-disclosure-container">
+
+            <i class="fas fa-info-circle"></i>
+
+            <p>
+                This page describes potential volunteering activities.
+                Specific opportunities, organisational arrangements
+                and any relationship with public figures should be
+                confirmed and accurately disclosed before recruitment
+                or participation.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="footer-logo">
+                    James Talarico
+                    <span>FOUNDATION</span>
+                </a>
+
+                <p>
+                    Supporting community-focused initiatives
+                    through compassion, participation and
+                    responsible charitable work.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h4>Quick Links</h4>
+
+                <a href="index.html">Home</a>
+                <a href="index.html#about">About Us</a>
+                <a href="campaign.html">Our Campaign</a>
+                <a href="index.html#causes">Our Causes</a>
+                <a href="volunteer.html">Volunteer</a>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h4>Get Involved</h4>
+
+                <a href="index.html#contact">Contact Us</a>
+                <a href="index.html#donate">Donation Information</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 James Talarico Foundation.
+                All rights reserved.
+            </p>
+
+        </div>
+
     </footer>
 
 
-    <script src="script.js"></script>
+    <!-- MOBILE NAVIGATION -->
+
+    <script>
+
+        const menuButton = document.querySelector(".mobile-menu-toggle");
+        const navigation = document.querySelector(".main-nav");
+
+        if (menuButton && navigation) {
+
+            menuButton.addEventListener("click", function () {
+
+                navigation.classList.toggle("active");
+
+                const isOpen = navigation.classList.contains("active");
+
+                menuButton.setAttribute("aria-expanded", isOpen);
+
+                const icon = menuButton.querySelector("i");
+
+                if (isOpen) {
+                    icon.classList.replace("fa-bars", "fa-times");
+                } else {
+                    icon.classList.replace("fa-times", "fa-bars");
+                }
+
+            });
+
+        }
+
+    </script>
 
 </body>
 

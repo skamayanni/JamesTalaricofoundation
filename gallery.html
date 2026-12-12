@@ -5,38 +5,65 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Our Gallery | JamesTalaricofoundation</title>
+    <title>Gallery | James Talarico Foundation</title>
 
-    <link
-        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap"
+    <meta name="description"
+        content="Explore photographs and documented activities associated with the foundation's community initiatives.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap"
         rel="stylesheet">
 
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="pages.css">
+
 </head>
 
 <body>
+
+    <!-- ANNOUNCEMENT BAR -->
+
+    <div class="announcement-bar">
+        <p>
+            Spreading kindness and supporting stronger communities.
+        </p>
+    </div>
+
+
+    <!-- HEADER -->
 
     <header class="header">
         <div class="container nav-container">
 
             <a href="index.html" class="logo">
-                <span class="logo-icon"><i class="fas fa-hands-holding-child"></i></span>
-                <span>JamesTalarico<span class="logo-highlight">foundation</span></span>
+                <span class="logo-icon">
+                    <i class="fas fa-hands-holding-child"></i>
+                </span>
+
+                <span>
+                    JamesTalarico<span class="logo-highlight">foundation</span>
+                    <small>Giving Hope. Changing Lives.</small>
+                </span>
             </a>
 
             <nav class="nav-menu" id="navMenu">
                 <a href="index.html">Home</a>
                 <a href="about.html">About Us</a>
-                <a href="campaign.html">Campaign</a>
+                <a href="campaign.html">Our Campaign</a>
                 <a href="gallery.html">Gallery</a>
                 <a href="contact.html">Contact</a>
+                <a href="volunteer.html" class="mobile-donate">Volunteer</a>
             </nav>
 
             <div class="nav-right">
-                <a href="index.html#donate" class="btn btn-primary nav-donate">Donate Now</a>
+                <a href="index.html#donate" class="btn btn-primary nav-donate">
+                    Donate Now <i class="fas fa-arrow-right"></i>
+                </a>
 
                 <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
                     <i class="fas fa-bars"></i>
@@ -47,28 +74,125 @@
     </header>
 
 
-    <section class="page-hero">
-        <div class="container">
-            <span>OUR COMMUNITY</span>
-            <h1>Moments That Matter.</h1>
-            <p>See the people, causes and communities that inspire our mission.</p>
+    <!-- GALLERY HERO -->
+
+    <section class="gallery-hero">
+
+        <div class="gallery-hero-overlay"></div>
+
+        <div class="gallery-hero-content">
+
+            <span>OUR COMMUNITY GALLERY</span>
+
+            <h1>
+                Moments of
+                <span>Compassion & Community</span>
+            </h1>
+
+            <p>
+                A visual space for sharing verified photographs,
+                documented activities and meaningful moments
+                from community-focused initiatives.
+            </p>
+
+            <a href="#gallery-collection" class="gallery-hero-btn">
+                Explore Gallery
+                <i class="fas fa-arrow-down"></i>
+            </a>
+
         </div>
+
     </section>
 
 
-    <section class="page-section">
+    <!-- GALLERY INTRODUCTION -->
 
-        <div class="container">
+    <section class="gallery-intro">
 
-            <div class="section-heading">
-                <span class="section-tag">OUR GALLERY</span>
-                <h2>Compassion In Action.</h2>
-                <p>Photographs from our humanitarian work and community initiatives.</p>
+        <div class="gallery-intro-container">
+
+            <span class="gallery-eyebrow">
+                STORIES THROUGH IMAGES
+            </span>
+
+            <h2>
+                A Closer Look at
+                <span>Community Activities</span>
+            </h2>
+
+            <p>
+                Photographs can help communicate the experiences,
+                activities and people behind community initiatives.
+                This gallery is intended to showcase authentic,
+                appropriately documented moments.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- GALLERY COLLECTION -->
+
+    <section class="gallery-collection" id="gallery-collection">
+
+        <div class="gallery-container">
+
+            <div class="gallery-section-heading">
+
+                <span class="gallery-eyebrow">
+                    EXPLORE OUR COLLECTION
+                </span>
+
+                <h2>
+                    Our Photo
+                    <span>Gallery</span>
+                </h2>
+
+                <p>
+                    Select a category to explore the photographs.
+                </p>
+
             </div>
 
-            <div class="gallery-grid">
 
-                <div class="gallery-card">
+            <!-- FILTER BUTTONS -->
+
+            <div class="gallery-filters">
+
+                <button class="gallery-filter active"
+                    data-filter="all">
+                    All Photos
+                </button>
+
+                <button class="gallery-filter"
+                    data-filter="community">
+                    Community
+                </button>
+
+                <button class="gallery-filter"
+                    data-filter="education">
+                    Education
+                </button>
+
+                <button class="gallery-filter"
+                    data-filter="food">
+                    Food Assistance
+                </button>
+
+                <button class="gallery-filter"
+                    data-filter="volunteers">
+                    Volunteers
+                </button>
+
+            </div>
+
+
+            <!-- PHOTO GRID -->
+
+             <div class="gallery-grid">
+
+                <div class="gallery-item" data-category="community">
                     <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=800&q=85"
                         alt="Children and community support">
                     <div class="gallery-caption">
@@ -77,7 +201,7 @@
                     </div>
                 </div>
 
-                <div class="gallery-card">
+                <div class="gallery-item" data-category="education">
                     <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=85"
                         alt="Education">
                     <div class="gallery-caption">
@@ -86,7 +210,7 @@
                     </div>
                 </div>
 
-                <div class="gallery-card">
+                <div class="gallery-item" data-category="food">
                     <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=800&q=85"
                         alt="Food assistance">
                     <div class="gallery-caption">
@@ -95,7 +219,7 @@
                     </div>
                 </div>
 
-                <div class="gallery-card">
+                <div class="gallery-item" data-category="volunteers">
                     <img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?auto=format&fit=crop&w=800&q=85"
                         alt="Community volunteering">
                     <div class="gallery-caption">
@@ -104,7 +228,7 @@
                     </div>
                 </div>
 
-                <div class="gallery-card">
+                <div class="gallery-item" data-category="community">
                     <img src="https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?auto=format&fit=crop&w=800&q=85"
                         alt="Charitable giving">
                     <div class="gallery-caption">
@@ -113,8 +237,35 @@
                     </div>
                 </div>
 
-                <div class="gallery-card">
+                <div class="gallery-item" data-category="education">
                     <img src="https://images.unsplash.com/photo-1489493585363-d69421e0edd3?auto=format&fit=crop&w=800&q=85"
+                        alt="Community assistance">
+                    <div class="gallery-caption">
+                        <h3>Building Hope</h3>
+                        <p>Supporting communities</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="food">
+                    <img src="/img/chamerica.jpeg"
+                        alt="Community assistance">
+                    <div class="gallery-caption">
+                        <h3>Building Hope</h3>
+                        <p>Supporting communities</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="volunteers">
+                    <img src="https://images.unsplash.com/photo-1489493585363-d69421e0edd3?auto=format&fit=crop&w=800&q=85"
+                        alt="Community assistance">
+                    <div class="gallery-caption">
+                        <h3>Building Hope</h3>
+                        <p>Supporting communities</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="volunteers">
+                    <img src="/img/community-feeding.jpeg"
                         alt="Community assistance">
                     <div class="gallery-caption">
                         <h3>Building Hope</h3>
@@ -129,35 +280,302 @@
     </section>
 
 
-    <section class="cta-section">
-        <div class="container cta-content">
-            <span>YOU CAN BE PART OF OUR STORY</span>
-            <h2>Help Us Create More Moments Of Hope.</h2>
-            <p>Support our humanitarian initiatives and make a difference.</p>
-            <a href="index.html#donate" class="btn btn-light">Donate Today</a>
+    <!-- PHOTO PREVIEW MODAL -->
+
+    <div class="gallery-lightbox" id="galleryLightbox"
+        role="dialog" aria-modal="true" aria-label="Image preview">
+
+        <button class="gallery-lightbox-close"
+            aria-label="Close image preview">
+            <i class="fas fa-times"></i>
+        </button>
+
+        <button class="gallery-lightbox-prev"
+            aria-label="Previous photograph">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+
+        <img src="" alt="Expanded gallery photograph"
+            id="lightboxImage">
+
+        <button class="gallery-lightbox-next"
+            aria-label="Next photograph">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+
+    </div>
+
+
+    <!-- GALLERY CTA -->
+
+    <section class="gallery-cta">
+
+        <div class="gallery-cta-content">
+
+            <span>COMMUNITY. COMPASSION. CONNECTION.</span>
+
+            <h2>
+                Every Story Deserves
+                to Be Shared Responsibly.
+            </h2>
+
+            <p>
+                Explore our community-focused initiatives
+                and learn more about opportunities to participate.
+            </p>
+
+            <a href="volunteer.html" class="gallery-cta-btn">
+                Explore Volunteering
+                <i class="fas fa-arrow-right"></i>
+            </a>
+
         </div>
+
     </section>
 
 
-    <footer class="footer">
-        <div class="container footer-bottom-content">
-            <p>© <span class="currentYear"></span> JamesTalaricofoundation.</p>
-            <p>Texas, United States.</p>
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="footer-logo">
+                    James Talarico
+                    <span>FOUNDATION</span>
+                </a>
+
+                <p>
+                    Supporting community-focused initiatives
+                    through compassion, participation and
+                    responsible charitable work.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h4>Quick Links</h4>
+
+                <a href="index.html">Home</a>
+                <a href="campaign.html">Our Campaign</a>
+                <a href="volunteer.html">Volunteer</a>
+                <a href="gallery.html">Gallery</a>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h4>Get Involved</h4>
+
+                <a href="index.html#contact">Contact Us</a>
+                <a href="index.html#donate">Donation Information</a>
+
+            </div>
+
         </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 James Talarico Foundation.
+                All rights reserved.
+            </p>
+
+        </div>
+
     </footer>
 
-    <script src="script.js"></script>
 
-    <!-- FLOATING WHATSAPP SUPPORT -->
-    <a href="https://wa.me/18177509748?text=Hello%20JamesTalaricoFoundation,%20I%20need%20some%20assistance."
-        class="whatsapp-support" target="_blank" rel="noopener noreferrer" aria-label="Contact us on WhatsApp">
+    <!-- JAVASCRIPT -->
 
-        <i class="fab fa-whatsapp"></i>
+    <script>
 
-        <span class="whatsapp-tooltip">Chat with us</span>
+        // MOBILE NAVIGATION
 
-    </a>
+        const menuButton = document.querySelector(".mobile-menu-toggle");
+        const navigation = document.querySelector(".main-nav");
+
+        if (menuButton && navigation) {
+
+            menuButton.addEventListener("click", function () {
+
+                navigation.classList.toggle("active");
+
+                const isOpen = navigation.classList.contains("active");
+
+                menuButton.setAttribute("aria-expanded", isOpen);
+
+                const icon = menuButton.querySelector("i");
+
+                if (isOpen) {
+                    icon.classList.replace("fa-bars", "fa-times");
+                } else {
+                    icon.classList.replace("fa-times", "fa-bars");
+                }
+
+            });
+
+        }
+
+
+        // GALLERY FILTERS
+
+        const filterButtons = document.querySelectorAll(".gallery-filter");
+        const galleryItems = document.querySelectorAll(".gallery-item");
+
+        filterButtons.forEach(button => {
+
+            button.addEventListener("click", function () {
+
+                const selectedFilter = this.dataset.filter;
+
+                filterButtons.forEach(btn => {
+                    btn.classList.remove("active");
+                });
+
+                this.classList.add("active");
+
+                galleryItems.forEach(item => {
+
+                    const category = item.dataset.category;
+
+                    if (selectedFilter === "all" || category === selectedFilter) {
+                        item.classList.remove("hidden");
+                    } else {
+                        item.classList.add("hidden");
+                    }
+
+                });
+
+            });
+
+        });
+
+
+        // IMAGE LIGHTBOX
+
+        const lightbox = document.getElementById("galleryLightbox");
+        const lightboxImage = document.getElementById("lightboxImage");
+
+        const closeLightbox = document.querySelector(".gallery-lightbox-close");
+        const previousButton = document.querySelector(".gallery-lightbox-prev");
+        const nextButton = document.querySelector(".gallery-lightbox-next");
+
+        let currentImageIndex = 0;
+        let visibleImages = [];
+
+        function getVisibleImages() {
+
+            return Array.from(galleryItems)
+                .filter(item => !item.classList.contains("hidden"));
+
+        }
+
+        function openLightbox(index) {
+
+            visibleImages = getVisibleImages();
+
+            currentImageIndex = index;
+
+            if (!visibleImages.length) return;
+
+            const image = visibleImages[currentImageIndex].querySelector("img");
+
+            lightboxImage.src = image.src;
+            lightboxImage.alt = image.alt;
+
+            lightbox.classList.add("active");
+
+            document.body.style.overflow = "hidden";
+
+            closeLightbox.focus();
+
+        }
+
+        function changeLightboxImage(direction) {
+
+            if (!visibleImages.length) return;
+
+            currentImageIndex =
+                (currentImageIndex + direction + visibleImages.length)
+                % visibleImages.length;
+
+            const image = visibleImages[currentImageIndex].querySelector("img");
+
+            lightboxImage.src = image.src;
+            lightboxImage.alt = image.alt;
+
+        }
+
+        galleryItems.forEach(item => {
+
+            const button = item.querySelector(".gallery-view-btn");
+
+            button.addEventListener("click", function () {
+
+                const visible = getVisibleImages();
+
+                const index = visible.indexOf(item);
+
+                openLightbox(index);
+
+            });
+
+        });
+
+
+        function closeGalleryLightbox() {
+
+            lightbox.classList.remove("active");
+
+            document.body.style.overflow = "";
+
+        }
+
+        closeLightbox.addEventListener("click", closeGalleryLightbox);
+
+        previousButton.addEventListener("click", function () {
+            changeLightboxImage(-1);
+        });
+
+        nextButton.addEventListener("click", function () {
+            changeLightboxImage(1);
+        });
+
+        lightbox.addEventListener("click", function (event) {
+
+            if (event.target === lightbox) {
+                closeGalleryLightbox();
+            }
+
+        });
+
+
+        document.addEventListener("keydown", function (event) {
+
+            if (!lightbox.classList.contains("active")) return;
+
+            if (event.key === "Escape") {
+                closeGalleryLightbox();
+            }
+
+            if (event.key === "ArrowLeft") {
+                changeLightboxImage(-1);
+            }
+
+            if (event.key === "ArrowRight") {
+                changeLightboxImage(1);
+            }
+
+        });
+
+    </script>
 
 </body>
-
 </html>
